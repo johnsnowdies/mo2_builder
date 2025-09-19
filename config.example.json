@@ -1,0 +1,25 @@
+{
+  "modOrganizer": {
+    "modsPath": "C:\\Modding\\mo2\\mods",
+    "buildsPath": ".\\builds", 
+    "patchesPath": ".\\patches"
+  },
+  "ssh": {
+    "enabled": false,
+    "server": "",
+    "port": 22,
+    "username": "",
+    "keyPath": ".\\keys\\id_rsa",
+    "remotePath": "/var/www/stalker/patches/"
+  },
+  "editor": {
+    "command": "notepad.exe",
+    "args": []
+  },
+  "compression": {
+    "level": "Optimal"
+  },
+  "excludeFiles": [
+    "launcherconfig.toml"
+  ]
+}
